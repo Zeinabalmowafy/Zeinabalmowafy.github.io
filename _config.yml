@@ -3,8 +3,59 @@ logo: /assets/img/logo.png
 description: Minimal is a theme for GitHub Pages.
 show_downloads: true
 google_analytics:
+# -----------------------------------------------
+# Add / merge these into your existing _config.yml
+# -----------------------------------------------
+
+title: "Zeinab Al-Mowafy"
+subtitle: "Senior Software Engineer | IoT | AWS Solutions Architect"
+description: "Portfolio of cloud, IoT, and edge computing projects."
+url: "https://Zeinabalmowafy.github.io"
+
+# Theme
 remote_theme: mmistakes/minimal-mistakes
-minimal_mistakes_skin: "dark"
+minimal_mistakes_skin: "dark"   # options: default, air, aqua, contrast, dark, dirt, mint, sunrise
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
+# Author sidebar
+author:
+  name: "Zeinab Al-Mowafy"
+  bio: "Senior IoT Software Engineer & AWS Solutions Architect. 10+ years building cloud-native backend systems, IoT pipelines, and edge computing solutions."
+  location: "Rugby, UK"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/zeinab-almowafy-29875831/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/Zeinabalmowafy"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:z.almowafy@gmail.com"
+
+# Collections — tells Jekyll to process _projects/
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Default front matter for project pages
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: single
+      author_profile: true
+      share: false
+      related: false
+
+# Navigation
+navigation:
+  main:
+    - title: "Projects"
+      url: /projects/
+    - title: "About"
+      url: /about/
+
