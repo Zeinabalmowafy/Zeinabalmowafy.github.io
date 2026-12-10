@@ -1,8 +1,6 @@
 ---
 title: "Aceleron Cloud Services"
 excerpt: "Multi-tier serverless and containerised backend platform powering Aceleron's IoT, operations, and smart energy domains on AWS."
-header:
-  teaser: /assets/images/projects/aceleron-cloud-services.png
 tags:
   - Python
   - AWS Lambda
