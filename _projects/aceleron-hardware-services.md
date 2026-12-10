@@ -1,8 +1,6 @@
 ---
 title: "Aceleron Hardware Services — Battery Gateway"
 excerpt: "Edge IoT gateway running on Raspberry Pi to collect, decode, and forward battery telemetry data from CAN bus, Serial, and MQTT sources to AWS."
-header:
-  teaser: /assets/images/projects/aceleron-hardware-services.png
 tags:
   - Python
   - IoT
