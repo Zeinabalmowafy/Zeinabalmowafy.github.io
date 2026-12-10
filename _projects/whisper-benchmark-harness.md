@@ -1,8 +1,6 @@
 ---
 title: "Whisper.cpp Benchmark Harness"
 excerpt: "A cross-platform benchmarking tool for whisper.cpp that measures transcription speed, CPU/RAM usage, thermal behaviour, throttling, and word-error rate across a matrix of model configurations."
-header:
-  teaser: /assets/images/projects/whisper-benchmark.png
 tags:
   - Python
   - Raspberry Pi
