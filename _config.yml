@@ -51,11 +51,5 @@ defaults:
       share: false
       related: false
 
-# Navigation
-navigation:
-  main:
-    - title: "Projects"
-      url: /projects/
-    - title: "About"
-      url: /about/
+
 
